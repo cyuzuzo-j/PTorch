@@ -1,6 +1,6 @@
 # PTorch
 
-> **Attribution:** A significant portion of this code is based on [AndreasBergmeister/pjax](https://github.com/AndreasBergmeister/pjax), which is also included as the PJAX baseline (`third_party/pjax`).
+> **Attribution:**  this code is based on [AndreasBergmeister/pjax](https://github.com/AndreasBergmeister/pjax)
 
 A PyTorch-based framework for training neural networks via **cyclic projections** instead of backpropagation. Rather than computing gradients, each layer's backward pass finds the nearest point satisfying its local constraint (a projection), and optimizers consume these projection targets as pseudo-gradients.
 
